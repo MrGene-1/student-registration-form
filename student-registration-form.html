@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body>
+
+    <h1>Student Registration Form</h1>
+    <form>
+
+        <fieldset>
+            <legend>Personal Information</legend>
+            <label for="first-name">First Name:</label>
+            <input
+                  type="text" 
+                  id="first-name" 
+                  name="first_name" 
+                  placeholder="Name" 
+                  pattern="[A-Za-z\s]+"
+                  title="Name should only contain letters and spaces"
+                  required>
+                  <br><br>
+                  
+            <label for="last-name">Last Name:</label>
+            <input 
+                  type="text"
+                  id="last-name"
+                  name="last_name"
+                  placeholder="Last Name"
+                  pattern="[A-Za-z\s]+"
+                  title="Name should only contain letters and spaces"
+                  required>
+                  <br><br>
+
+            <label for="email-address">Email Address:</label>
+            <input 
+                  type="email"
+                  id="email-address"
+                  name="email_address"
+                  placeholder="Email Address"
+                  required>
+                  <br><br>
+
+            <label for="phone-number">Phone Number:</label>
+            <input
+                  type="tel"
+                  id="phone-number"
+                  name="phone_number"
+                  pattern="07[0-9]{8}|\+254[0-9]{9}"
+                  placeholder="0712345678 or +254712345678"
+                  required>
+        </fieldset>
+        
+        <fieldset>
+            <legend>Academic Information</legend>
+
+            <label for="level">Applying for Level:</label>
+            <select id="level" name="applied_level" required>
+                <option value="" disabled selected>Select Level</option>
+                <option value="undergraduate">Undergraduate</option>
+                <option value="postgraduate">Postgraduate</option>
+            </select><br><br>
+
+            <label for="program">Preferred Program:</label>
+            <select id="program" name="preferred_program" required>
+                <option value="" disabled selected>Select Program</option>
+                <option value="masters-degrees">Master's Degrees</option>
+                <option value="bachelors-degrees">Bachelor's Degrees</option>
+                <option value="certificates-diplomas">Certificates & Diplomas</option>
+            </select><br><br>
+
+            <label for="previous-year">Previous Academic Records:</label>
+            <input type="month" id="previous-year" name="previous_year">
+
+            <label for="score">Score:</label>
+            <input type="text" id="score" name="score"><br><br>
+        </fieldset>
+        
+        <fieldset>
+            <legend>Parent/Guardian Information</legend>
+
+            <label for="fathers-name">Father's Name:</label>
+            <input type="text" id="fathers-name" name="fathers_name" pattern="[A-Za-z\s]+" placeholder="Father's Name">
+            <br><br>
+
+            <label for="fathers-occupation">Occupation:</label>
+            <input type="text" id="fathers-occupation" name="fathers_occupation" placeholder="Father's Occupation">
+            <br><br>
+
+            <label for="fathers-tel">Contact Number:</label>
+            <input type="tel" id="fathers-tel" name="fathers_contact_number" placeholder="0712345678">
+            <br><br>
+
+            <label for="mothers-name">Mother's Name:</label>
+            <input type="text" id="mothers-name" name="mothers_name" pattern="[A-Za-z\s]+" placeholder="Mother's Name">
+            <br><br>
+
+            <label for="mothers-occupation">Occupation:</label>
+            <input type="text" id="mothers-occupation" name="mothers_occupation" placeholder="Mother's Occupation">
+            <br><br>
+
+            <label for="mothers-tel">Contact Number:</label>
+            <input type="tel" id="mothers-tel" name="mothers_contact_number" placeholder="0712345678">
+            <br><br>
+
+            <label for="guardians-name">Guardian's Name (if applicable):</label>
+            <input type="text" id="guardians-name" name="guardians_name" pattern="[A-Za-z\s]+" placeholder="Guardian's Name">
+            <br><br>
+
+            <label for="relationship-with-student">Relationship with student:</label>
+            <input type="text" id="relationship-with-student" name="relationship_with_student" placeholder="Relationship with student">
+            <br><br>
+
+            <label for="guardians-tel">Contact Number:</label>
+            <input type="tel" id="guardians-tel" name="guardians_contact_number" placeholder="0712345678">
+        </fieldset>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+
+    </form>
+</body>
+</html>
